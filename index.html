@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>農會路線推薦地圖</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="app-header">
+  <h1>農會路線推薦地圖</h1>
+  <p class="subtitle">輸入起點與終點，看看沿途或附近有哪些值得認識的特色農會（最多 5 筆）</p>
+</header>
+
+<main class="app-main">
+  <section class="controls">
+    <form id="route-form" autocomplete="off">
+      <label>
+        起點
+        <input type="text" id="origin-input" placeholder="例如：台北市" required />
+      </label>
+      <label>
+        終點
+        <input type="text" id="destination-input" placeholder="例如：花蓮縣" required />
+      </label>
+      <button type="submit" id="search-btn">搜尋沿線特色農會</button>
+    </form>
+    <div id="status-banner" class="status-banner" hidden></div>
+  </section>
+
+  <section class="results-area">
+    <div id="map"></div>
+    <div id="results-list" class="results-list" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <p>
+    地圖底圖圖磚由 <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> World Street Map 提供；
+    地名搜尋使用 <a href="https://nominatim.openstreetmap.org/" target="_blank" rel="noopener">Nominatim</a>，資料來自 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 貢獻者；
+    路線服務由 <a href="http://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> 公共示範伺服器提供（無 SLA，可能暫時無法使用）。
+    農會資料為人工研究整理之靜態資料，<strong>營業狀態未經即時查核</strong>，詳見 <a href="README.md" target="_blank">README</a>。
+  </p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# scratch files from local tooling (e.g. pre-upload checks)
+.pre_upload_report.txt
+*.report.txt
+
+# dependency / build artifacts (if any local tooling ever adds these)
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
