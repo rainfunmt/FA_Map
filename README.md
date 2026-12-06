@@ -47,10 +47,9 @@ python -m http.server 8000
 農會資料（`data/farmer_associations.json`）是人工研究整理的靜態資料集，**不是即時爬蟲**，分兩個來源：
 
 1. **官方名錄**：[全國農會名錄 farmer.org.tw/basic_book.aspx](https://www.farmer.org.tw/basic_book.aspx) — 各地農會的正式名稱、地址等基本資訊。
-2. **特色佐證（決定哪些農會值得收錄、怎麼寫介紹）**：媒體報導與社群內容，包括：
+2. **特色佐證（決定哪些農會值得收錄、怎麼寫介紹）**：媒體報導，包括：
    - [全台前十農會引討論! 熱銷商品、特色美食一次看（TVBS）](https://news.tvbs.com.tw/travel/2930875)
    - 天下雜誌「微笑台灣」相關報導（smiletaiwan.cw.com.tw）
-   - Instagram 帳號 [`ilovesukilee`](https://www.instagram.com/ilovesukilee/) 作為補充來源 —— **註記**：一般文字網路搜尋查不到這個帳號的具體貼文內容（Instagram 貼文多半不被搜尋引擎索引），因此這個來源的內容未必完整反映在目前資料集中；若要更完整引用，需要有人直接在瀏覽器中開啟該帳號人工查看與記錄。
 
 ### 關鍵字研究（開工前置作業）
 
